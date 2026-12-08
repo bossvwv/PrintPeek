@@ -33,7 +33,7 @@ Click it for the job name, layer, estimated finish time, temperatures and any pr
 | | |
 |---|---|
 | macOS | 13 (Ventura) or newer |
-| Tested printers | Bambu Lab P2S |
+| Tested printers | Bambu Lab P2S and X2D Combo |
 | Other models | Expected to work wherever the printer accepts local MQTT logins, but untested. Reports welcome |
 
 Whether a printer answers on the local network while it is in normal cloud mode depends on the model and firmware. If yours doesn't, PrintPeek can't read it.
